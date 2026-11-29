@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "mode": "jpl-cad-snapshot",
-  "generatedAt": "2026-11-28T16:08:28+00:00",
+  "generatedAt": "2026-11-29T16:13:28+00:00",
   "notice": "Statyczna kopia danych NASA/JPL. Nie stanowi oceny ryzyka zderzenia.",
   "source": "https://ssd-api.jpl.nasa.gov/cad.api",
   "query": {
     "body": "Earth",
-    "date-min": "2026-11-28",
-    "date-max": "2027-11-29",
+    "date-min": "2026-11-29",
+    "date-max": "2027-11-30",
     "dist-max": "0.05",
     "sort": "date",
     "limit": "100",
@@ -30,24 +30,8 @@
     "diameter_sigma",
     "fullname"
   ],
-  "total": 152,
+  "total": 153,
   "rows": [
-    {
-      "des": "2026 WK3",
-      "orbit_id": "2",
-      "jd": 2461372.95165392,
-      "cd": "2026-Nov-28 10:50",
-      "dist": 0.00379579843518441,
-      "dist_min": 0.00378632261962676,
-      "dist_max": 0.00380527354487385,
-      "v_rel": 9.23184976360143,
-      "v_inf": 9.15549781516071,
-      "t_sigma_f": "< 00:01",
-      "h": 26.785,
-      "diameter": null,
-      "diameter_sigma": null,
-      "fullname": "(2026 WK3)"
-    },
     {
       "des": "2025 CP1",
       "orbit_id": "3",
@@ -130,16 +114,16 @@
     },
     {
       "des": "2026 WG",
-      "orbit_id": "4",
-      "jd": 2461382.647113896,
+      "orbit_id": "5",
+      "jd": 2461382.647071466,
       "cd": "2026-Dec-08 03:32",
-      "dist": 0.0294448307109822,
-      "dist_min": 0.0292734846382653,
-      "dist_max": 0.0296161676963575,
-      "v_rel": 6.2541081956393,
-      "v_inf": 6.23962244007994,
-      "t_sigma_f": "00:02",
-      "h": 25.291,
+      "dist": 0.0294517348784028,
+      "dist_min": 0.0292894961558053,
+      "dist_max": 0.029613965422108,
+      "v_rel": 6.25558886651607,
+      "v_inf": 6.24110994655806,
+      "t_sigma_f": "00:01",
+      "h": 25.206,
       "diameter": null,
       "diameter_sigma": null,
       "fullname": "(2026 WG)"
@@ -159,6 +143,22 @@
       "diameter": null,
       "diameter_sigma": null,
       "fullname": "(2016 NV)"
+    },
+    {
+      "des": "2026 WB4",
+      "orbit_id": "2",
+      "jd": 2461386.209511511,
+      "cd": "2026-Dec-11 17:02",
+      "dist": 0.0192377058279146,
+      "dist_min": 0.018995177548951,
+      "dist_max": 0.019480519382665,
+      "v_rel": 3.0693202755706,
+      "v_inf": 3.02385863091349,
+      "t_sigma_f": "01:25",
+      "h": 26.737,
+      "diameter": null,
+      "diameter_sigma": null,
+      "fullname": "(2026 WB4)"
     },
     {
       "des": "2010 VQ",
@@ -223,6 +223,22 @@
       "diameter": null,
       "diameter_sigma": null,
       "fullname": "(2026 LZ1)"
+    },
+    {
+      "des": "2026 WD4",
+      "orbit_id": "1",
+      "jd": 2461389.646341627,
+      "cd": "2026-Dec-15 03:31",
+      "dist": 0.035740230637223,
+      "dist_min": 0.03497355335232,
+      "dist_max": 0.0365069536454835,
+      "v_rel": 6.7865138317079,
+      "v_inf": 6.77551971893872,
+      "t_sigma_f": "06:42",
+      "h": 24.831,
+      "diameter": null,
+      "diameter_sigma": null,
+      "fullname": "(2026 WD4)"
     },
     {
       "des": "2025 YN",
@@ -1615,22 +1631,6 @@
       "diameter": null,
       "diameter_sigma": null,
       "fullname": "137108 (1999 AN10)"
-    },
-    {
-      "des": "2010 HA",
-      "orbit_id": "20",
-      "jd": 2461629.195538741,
-      "cd": "2027-Aug-11 16:42",
-      "dist": 0.0414004837622269,
-      "dist_min": 0.041399377246534,
-      "dist_max": 0.0414015903625697,
-      "v_rel": 4.65198697217616,
-      "v_inf": 4.6381316804036,
-      "t_sigma_f": "< 00:01",
-      "h": 24.04,
-      "diameter": 0.032,
-      "diameter_sigma": 0.004,
-      "fullname": "(2010 HA)"
     }
   ]
 }
